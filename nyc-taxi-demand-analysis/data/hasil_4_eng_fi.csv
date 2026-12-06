@@ -1,0 +1,9 @@
+"day_type","period","total_trips","avg_fare","avg_duration","fare_per_min"
+"Weekday","Busy evening",854177,21.60,18.1,1.19
+"Weekday","Busy morning",351569,23.29,19.0,1.23
+"Weekday","Night",438374,25.30,17.5,1.44
+"Weekday","Normal",1008874,23.44,21.0,1.11
+"Weekend","Busy evening",283340,22.56,18.6,1.21
+"Weekend","Busy morning",65828,21.30,14.5,1.47
+"Weekend","Night",288041,24.21,17.0,1.43
+"Weekend","Normal",376013,21.87,17.7,1.23
