@@ -36,5 +36,5 @@ Raw data is not included because of file size.
 3. Export query results and open them in Tableau.
 
 ## Limitations
-Yellow taxi data, not Grab data; one month only; no driver supply data;
+One month only; no driver supply data;
 fare per minute excludes waiting time; descriptive analysis only.
