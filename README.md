@@ -4,7 +4,7 @@ Analysis of 3.67M NYC yellow taxi trips (September 2026) to understand
 demand patterns and their implications for driver incentives.
 
 **Dashboard:** [Tableau Public](https://public.tableau.com/app/profile/alfa.febrian/viz/Book2_17964174228150/Dashboard2)
-**Research brief:** [PDF](brief/NYC-Taxi-Demand-Patterns.pdf)
+**Research brief:** [PDF](nyc-taxi-demand-analysis/brief/NYC Taxi Demand Patterns.pdf)
 
 ## Research question
 When and where does demand peak, and what does it mean for driver incentive planning?
